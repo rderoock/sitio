@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Común | Roberto de Roock</title>
+  <meta name="description" content="Común is free software for running open AI models offline under rules a group writes and votes on: Sala for meetings, Aprende for training, Morral for solo work, Archivo for language archives.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232536A6'/%3E%3Cpath d='M9 8h9a6 6 0 0 1 0 12h-4v4H9z M14 12v4h4a2 2 0 0 0 0-4z' fill='%23fff' fill-rule='evenodd'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="name" href="index.html">Roberto de Roock</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="comun.html" aria-current="page">Común</a></li>
+          <li><a href="everett.html">Everett</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Común</h1>
+    <p class="lede">AI that a group holds, not rents.</p>
+    <p>Común is free software that lets an organization run open AI models offline on its own computers, with no accounts, under rules the group writes and votes on. Hosted AI turns what a group says into someone else's asset. Común keeps the recording, the model and the rules in the room.</p>
+
+    <p class="status-line"><span class="mark" aria-hidden="true"></span><strong>Status.</strong> Working prototypes. They have passed automated tests, including an accessibility check, and run with made-up data. No community has used them yet, and I have not yet run them on the target hardware with real people.</p>
+
+    <h2>The tools</h2>
+    <dl class="ledger">
+      <div>
+        <dt><a href="https://github.com/rderoock/comun">Sala</a></dt>
+        <dd>Group meetings. A laptop with no internet hosts the room, phones join over a local network, and spoken Spanish and English appear as captions with translation between them. A meeting opens under a charter the group votes on and ends with a receipt of what was kept. A demo mode with a made-up meeting lets anyone try it without a microphone.</dd>
+        <dd class="status"><span class="mark" aria-hidden="true"></span>Working prototype.</dd>
+      </div>
+      <div>
+        <dt><a href="https://github.com/rderoock/aprende">Aprende</a></dt>
+        <dd>A group trains a small add-on for a language model from its own text, on its own machine. Sala can load the add-on, switched off by default, and apply it per request after the group scores the add-on against the plain model.</dd>
+        <dd class="status"><span class="mark" aria-hidden="true"></span>Working prototype. Training at full model size is not yet tested.</dd>
+      </div>
+      <div>
+        <dt><a href="https://github.com/rderoock/morral">Morral</a></dt>
+        <dd>A one-person assistant that lives on a second USB stick and runs under Tails, so nothing touches the host computer. It can use a group's add-on through a tick box.</dd>
+        <dd class="status"><span class="mark" aria-hidden="true"></span>Working prototype. With the current llamafile build, add-ons crash on load and Morral falls back to the plain model.</dd>
+      </div>
+      <div>
+        <dt>Archivo</dt>
+        <dd>Language archives that stay under the control of the people whose language it is. Archive work with Indigenous languages will begin only with the consent and review of the communities and institutions involved.</dd>
+        <dd class="status"><span class="mark" aria-hidden="true"></span>In design.</dd>
+      </div>
+    </dl>
+
+    <h2>Where to look</h2>
+    <p>The project site is at <a href="https://rderoock.github.io/proyecto-comun/">rderoock.github.io/proyecto-comun</a>. The code for each tool is in a repository under <a href="https://github.com/rderoock">github.com/rderoock</a>. Each README states what is tested and what is not.</p>
+
+    <h2>Why it is built this way</h2>
+    <p>My research treats AI as a reorganization of communicative labor: talk, writing and translation that groups already do get captured as training material and rented back. The design answer is not a friendlier hosted service. It is small models that run where the group meets, a charter the group can vote on and change, and receipts that show what was kept. The groups I work with in Santa Cruz and Salinas set the terms, and none of this goes to a community before they have decided they want it.</p>
+  </main>
+  <footer class="wrap foot">
+    <p>Associate Professor of Education, University of California, Santa Cruz. This site loads nothing from other sites unless you ask for the CV, and it sets no cookies.</p>
+    <p>Updated December 2026.</p>
+  </footer>
+</body>
+</html>
