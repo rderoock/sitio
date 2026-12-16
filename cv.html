@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CV | Roberto de Roock</title>
-  <meta name="description" content="Curriculum vitae of Roberto de Roock.">
-  <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232536A6'/%3E%3Cpath d='M9 8h9a6 6 0 0 1 0 12h-4v4H9z M14 12v4h4a2 2 0 0 0 0-4z' fill='%23fff' fill-rule='evenodd'/%3E%3C/svg%3E">
+  <meta name="description" content="Short CV of Roberto de Roock: appointments, education, grants, service and languages, with a link to the full CV.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Crect x='4' y='4' width='24' height='24' fill='%23FFC233'/%3E%3Cpath d='M10 9h8a5 5 0 0 1 0 10h-3v4h-5z M15 13v2h3a1 1 0 0 0 0-2z' fill='%23000' fill-rule='evenodd'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,6 +22,7 @@
           <li><a href="everett.html">Everett</a></li>
           <li><a href="research.html">Research</a></li>
           <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="work.html">Work with me</a></li>
           <li><a href="cv.html" aria-current="page">CV</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -29,31 +31,55 @@
   </header>
   <main id="main" class="wrap">
     <h1>CV</h1>
-    <p>The CV is a document kept in Google Drive, so it is always the current version. Opening it here loads content from Google. Opening the link goes to Google directly.</p>
-    <p class="actions">
-      <a class="button" href="https://docs.google.com/document/d/13c6mBNeiI6fJPgFNGH--KKfTBzEAi6-B/view">Open the CV in a new tab</a>
-      <button type="button" id="load-cv" hidden>Show the CV on this page</button>
-    </p>
-    <div id="cv-frame" class="frame" hidden>
-      <iframe id="cv-iframe" title="Curriculum vitae of Roberto de Roock" data-src="https://docs.google.com/document/d/13c6mBNeiI6fJPgFNGH--KKfTBzEAi6-B/preview" loading="lazy"></iframe>
-    </div>
-    <script>
-      (function () {
-        var btn = document.getElementById("load-cv");
-        var box = document.getElementById("cv-frame");
-        var f = document.getElementById("cv-iframe");
-        btn.hidden = false;
-        btn.addEventListener("click", function () {
-          f.src = f.getAttribute("data-src");
-          box.hidden = false;
-          btn.hidden = true;
-        });
-      })();
-    </script>
+    <p class="lede">The short version. The full CV lists every article, talk and grant.</p>
+    <p class="actions"><a class="button" href="https://docs.google.com/document/d/13c6mBNeiI6fJPgFNGH--KKfTBzEAi6-B/view">Open the full CV</a> <a class="button ghost" href="https://orcid.org/0000-0002-4844-4386">ORCID record</a></p>
+    <!-- the full CV is a Google Doc shared as "anyone with the link can view" -->
+
+    <h2>Appointments</h2>
+    <dl class="years">
+      <div><dt>2025 to now</dt><dd>Dorothy E. Everett Chair and Director, Everett Program for Technology and Social Change, UC Santa Cruz</dd></div>
+      <div><dt>2024 to now</dt><dd>Associate Professor of Learning Sciences and Technology, Education Department, UC Santa Cruz</dd></div>
+      <div><dt>2020 to 2024</dt><dd>Assistant Professor of Learning Sciences and Technology, Education Department, UC Santa Cruz</dd></div>
+      <div><dt>2015 to 2020</dt><dd>Research Scientist, National Institute of Education, Nanyang Technological University, Singapore</dd></div>
+      <div><dt>2013 to 2015</dt><dd>Learning Scientist, Center for Games and Impact, Arizona State University</dd></div>
+      <div><dt>2003 to 2009</dt><dd>Middle school teacher in Tucson: digital arts, humanities and Spanish, and language arts</dd></div>
+    </dl>
+
+    <h2>Education</h2>
+    <dl class="years">
+      <div><dt>2015</dt><dd>PhD, Language, Reading and Culture, University of Arizona. Advisor: Norma González</dd></div>
+      <div><dt>2007</dt><dd>MA, Language, Reading and Culture, University of Arizona. Advisor: Luis Moll</dd></div>
+      <div><dt>2003</dt><dd>BA, History and Latin American Studies, University of Arizona</dd></div>
+    </dl>
+
+    <h2>Grants, selected</h2>
+    <dl class="years">
+      <div><dt>2024 to now</dt><dd>Principal investigator, Monterey Peninsula Foundation ($45,000) and UC Links ($25,000), for community technology work with Senderos and other partners</dd></div>
+      <div><dt>2023 to 2024</dt><dd>Principal investigator, Forging Community Research-Practice Pathways for Digital Justice in Education, Institute for Social Transformation Sprout Grant, UC Santa Cruz ($14,984)</dd></div>
+      <div><dt>2022 to 2023</dt><dd>Principal investigator, Educational Enclosures and the Digital Divide, Hellman Fellows ($23,500) and Building Belonging ($6,000)</dd></div>
+      <div><dt>2016 to 2023</dt><dd>Principal investigator or co-principal investigator on several research grants from the National Institute of Education, Singapore, on digital literacy, low-track students and early literacy technology</dd></div>
+    </dl>
+
+    <h2>Service</h2>
+    <dl class="years">
+      <div><dt>2024 to now</dt><dd>Chair, Undergraduate Program Committee, Education, UC Santa Cruz</dd></div>
+      <div><dt>2023 to now</dt><dd>Board member, <em>Pedagogies: An International Journal</em> (associate editor 2016 to 2023)</dd></div>
+      <div><dt>2020 to now</dt><dd>Organizing committee, Critical Media Literacy Conference of the Americas</dd></div>
+      <div><dt>2018 to now</dt><dd>Co-founder and organizer, Transnational Critical Literacy Network</dd></div>
+      <div><dt>Ongoing</dt><dd>Reviewer for <em>Learning, Media and Technology</em>, <em>Language and Education</em>, <em>Journal of Literacy Research</em> and the Literacy Research Association and American Educational Research Association conferences</dd></div>
+    </dl>
+
+    <h2>Selected invited talk</h2>
+    <dl class="years">
+      <div><dt>2024</dt><dd>Keynote, From language looting to liberation: AI, literacy, and educational justice. University of Johannesburg and Notre Dame conference on large-scale models, Johannesburg</dd></div>
+    </dl>
+
+    <h2>Languages</h2>
+    <p>English, Spanish (fluent). French and Bahasa Indonesia (beginning to intermediate). Research knowledge of Tohono O&rsquo;odham.</p>
   </main>
   <footer class="wrap foot">
-    <p>Associate Professor of Education, University of California, Santa Cruz. This site loads nothing from other sites unless you ask for the CV, and it sets no cookies.</p>
-    <p>Updated December 2026.</p>
+    <p>Roberto de Roock, Education Department, University of California, Santa Cruz. <a href="mailto:rderoock@ucsc.edu">rderoock@ucsc.edu</a></p>
+    <p>This site loads nothing from other sites and sets no cookies. Updated December 2026.</p>
   </footer>
 </body>
 </html>
