@@ -2,80 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Común | Roberto de Roock</title>
-  <meta name="description" content="Común is free software that lets a group run open AI models offline on its own computers, under rules it writes and votes on. Tools for meetings, training, solo work and archives.">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#000000">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Crect x='4' y='4' width='24' height='24' fill='%23FFC233'/%3E%3Cpath d='M10 9h8a5 5 0 0 1 0 10h-3v4h-5z M15 13v2h3a1 1 0 0 0 0-2z' fill='%23000' fill-rule='evenodd'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css">
+  <title>Común</title>
+  <meta http-equiv="refresh" content="0; url=https://rderoock.github.io/proyecto-comun/en/">
+  <link rel="canonical" href="https://rderoock.github.io/proyecto-comun/en/">
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="top">
-    <div class="wrap bar">
-      <a class="name" href="index.html">Roberto de Roock</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="comun.html" aria-current="page">Común</a></li>
-          <li><a href="everett.html">Everett</a></li>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="teaching.html">Teaching</a></li>
-          <li><a href="cv.html">CV</a></li>
-          <li><a href="work.html">Work with me</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-  <main id="main" class="wrap">
-    <h1>Común</h1>
-    <p class="lede">AI and language that a community holds, instead of renting.</p>
-    <p>Most AI today runs on a company&rsquo;s servers. Whatever a group says to it becomes data that the company keeps. Común is free software that runs the AI on a computer in the room, with no internet, no accounts and no company in the middle. Its center is language documentation: a community decides whether its language enters a model at all, and keeps its recordings, corrections and models. The group decides what the software may do, and it votes on those rules.</p>
-
-    <p class="status-line"><span class="mark" aria-hidden="true"></span><strong>Where it stands.</strong> The software runs and has passed automated tests, including an accessibility check, using made-up data. All the tools have been tested on my own hardware, including several laptops, desktops and phones, and I have held test meetings with the real models with phones joining over home Wi-Fi. No community has used it yet, and I have not yet tried the USB stick on a real laptop, or the planned equipment (a laptop and a small travel router), with real people. Treat it as a working prototype. <a href="https://github.com/rderoock/comun#what-has-been-tested">The README lists what has and has not been tested.</a></p>
-
-    <h2>The tools</h2>
-    <dl class="ledger">
-      <div>
-        <dt><a href="https://github.com/rderoock/serambi">Enseña</a>, for learning a language from the people who speak it</dt>
-        <dd>Young people run sessions in which the model tries a line in the community&rsquo;s language and a speaker corrects it, with a recording and the reason. Each correction teaches the young person who runs the session. The community keeps it as documentation, and as training material for Aprende if the group chooses. The first version is a phone app called Serambi, built for Singapore Malay so I could test it before asking any community for its time.</dd>
-        <dd class="status"><span class="mark" aria-hidden="true"></span>Early prototype. It calls an online model unless it is pointed at a local server, so it is not yet the offline, community-held version described here. No community is using it yet.</dd>
-      </div>
-      <div>
-        <dt><a href="https://github.com/rderoock/aprende">Aprende</a>, for training a community&rsquo;s own speech model</dt>
-        <dd>With recordings each speaker agrees to share, Aprende adapts Meta&rsquo;s open speech model so it hears the community&rsquo;s language better. It trains on a computer the group trusts and returns the model to the group, which votes on whether to use it. It can also train a small add-on that helps the text model with the group&rsquo;s words.</dd>
-        <dd class="status"><span class="mark" aria-hidden="true"></span>Working prototype. On Mixtec clips the base model had already seen, letter errors fell from 35% to 19%; it has not yet been tested on new speakers.</dd>
-      </div>
-      <div>
-        <dt>Archivo, for language archives</dt>
-        <dd>Archives of recordings and texts that stay under the control of the people whose language it is. I will not start archive work with Indigenous languages until the communities and the institutional review boards involved have approved it.</dd>
-        <dd class="status"><span class="mark" aria-hidden="true"></span>In design. No code yet.</dd>
-      </div>
-      <div>
-        <dt><a href="https://github.com/rderoock/comun">Sala</a>, for group meetings</dt>
-        <dd>One laptop with no internet connection hosts the meeting. People join from their phones over a local wireless network. What is said appears as captions, with translation between Spanish and English. Before the meeting starts, the group votes on a charter: the rules for that meeting, such as whether anything is saved. At the end the software produces a receipt of what it kept. Once a community has a model for its language, Sala can caption it. A demo mode with a made-up meeting lets anyone try it without a microphone.</dd>
-        <dd class="status"><span class="mark" aria-hidden="true"></span>Working prototype.</dd>
-      </div>
-      <div>
-        <dt><a href="https://github.com/rderoock/morral">Morral</a>, a private assistant for one person</dt>
-        <dd>An assistant that lives on a USB stick and runs under Tails. Tails is a privacy-focused operating system that starts from a USB stick and leaves nothing on the computer it borrows. Morral can use a group&rsquo;s add-on if the user ticks a box.</dd>
-        <dd class="status"><span class="mark" aria-hidden="true"></span>Working prototype. Add-ons currently fail to load with the underlying program Morral uses, so Morral falls back to the plain model. I am working on a fix.</dd>
-      </div>
-    </dl>
-
-    <h2>Who it is for</h2>
-    <p>Small organizations that meet in more than one language, that handle private information, or that have unreliable internet: tenant groups, language programs, youth organizations, community archives. The first partners will be groups connected to the Everett Program who ask for it. Nothing goes to a community before they decide they want it.</p>
-
-    <h2>Why I built it this way</h2>
-    <p>My research treats AI as a new way of organizing talk, writing and translation, work that groups already do for free. Hosted AI collects that work as training material and sells it back. A friendlier hosted service would not change that arrangement. Small models that run where the group meets, rules the group can change by vote, and receipts that show what was kept do change it.</p>
-
-    <h2>Where to look and what I need</h2>
-    <p>The project site is <a href="https://rderoock.github.io/proyecto-comun/">rderoock.github.io/proyecto-comun</a>. The code is public at <a href="https://github.com/rderoock">github.com/rderoock</a>, and each README says what has and has not been tested. Next I need a community group willing to run a real meeting with it, equipment for that test, and speakers of the languages involved to check the translations. If that is you, <a href="index.html#contact">write to me</a>.</p>
-  </main>
-  <footer class="wrap foot">
-    <p>Roberto de Roock, Education Department, University of California, Santa Cruz. <a href="mailto:rderoock@ucsc.edu">rderoock@ucsc.edu</a></p>
-    <p>This site loads nothing from other sites and sets no cookies. Updated December 2026.</p>
-  </footer>
-</body>
+<body><p>Común has moved to <a href="https://rderoock.github.io/proyecto-comun/en/">its project site</a>.</p></body>
 </html>
